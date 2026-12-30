@@ -1,0 +1,69 @@
+.pass-orbit {
+  position: absolute;
+  pointer-events: none;
+  display: none;
+  left: 50%;
+  top: 50%;
+  width: 320px;
+  height: 459px;
+  margin: -229.5px 0 0 -160px;
+  backface-visibility: hidden;
+}
+.pass-orbit svg {
+  position: absolute;
+  left: 14.0625%;
+  top: 12.355%;
+  width: 71.875%;
+}
+.pass-orbit.in-view,
+.flat .pass-orbit {
+  display: block;
+}
+.flat .pass-orbit {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pass-orbit .orbit-look {
+    transform: var(--gaze, translate(0, 0));
+    transition: transform 0.16s ease-out;
+  }
+  .pass-orbit .orbit-eyes {
+    animation: orbit-blink 7.6s linear infinite;
+  }
+  .pass-orbit .orbit-ring {
+    transform-origin: 108px 145px;
+    animation: orbit-drift 5.6s ease-in-out infinite;
+  }
+}
+@keyframes orbit-blink {
+  0%,
+  13%,
+  15.6%,
+  65%,
+  67.6%,
+  69%,
+  71.6%,
+  100% {
+    transform: scaleY(1);
+  }
+  14%,
+  14.4%,
+  66%,
+  66.4%,
+  70%,
+  70.4% {
+    transform: scaleY(0.13);
+  }
+}
+@keyframes orbit-drift {
+  0%,
+  100% {
+    transform: rotate(-5deg) translateY(-2px);
+  }
+  50% {
+    transform: rotate(5deg) translateY(2px);
+  }
+}

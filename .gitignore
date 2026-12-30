@@ -1,0 +1,10 @@
+/archive/
+/preview/
+/research/*
+!/research/profile.md
+/*.JPG
+/*.JPEG
+/*.PNG
+/*.pdf
+.DS_Store
+.env*
