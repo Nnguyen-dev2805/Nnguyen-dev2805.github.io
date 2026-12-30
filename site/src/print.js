@@ -108,7 +108,19 @@ export function cardPrint(img, back = false) {
   g.addColorStop(1, "#101113");
   c.fillStyle = g;
   c.fillRect(0, 0, 960, 1376);
-  printMini(c, 99, 77, 108, white, ink);
+  if (back) {
+    const wordmark = "700 78px " + sans;
+    text(c, "ichibo", 50, 108, wordmark, white, -4);
+    c.letterSpacing = "-4px";
+    const dotX = 50 + c.measureText("ichibo").width + 12;
+    c.letterSpacing = "0px";
+    c.beginPath();
+    c.arc(dotX, 100, 9, 0, 2 * Math.PI);
+    c.fillStyle = "#ff6028";
+    c.fill();
+  } else {
+    printMini(c, 99, 77, 108, white, ink);
+  }
   text(c, "ID — 2805", 666, 98, "500 34px " + mono, white, 2);
   c.fillStyle = avocado;
   c.fillRect(882, 74, 22, 22);

@@ -325,7 +325,7 @@ function Footer() {
       <a
         className="orbit-home"
         href="#home"
-        aria-label="Back to top with Bơ Orbit"
+        aria-label="Back to top with ichibo"
       >
         <Orbit />
       </a>

@@ -45,8 +45,8 @@ export function Badge({ github }) {
         className="pass"
         aria-label={
           rear
-            ? "Flip back to portrait"
-            : "Flip my ID card to see GitHub QR code"
+            ? "ichibo and GitHub QR code. Flip back to portrait"
+            : "Flip my ID card to meet ichibo and see my GitHub QR code"
         }
         aria-pressed={rear}
         ref={button}

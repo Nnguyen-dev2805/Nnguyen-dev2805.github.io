@@ -15,9 +15,9 @@ Prefer the light, oversized editorial hero, avocado-green woven lanyard, and rea
 
 Keep opening concept 03, Kinetic Typography. Start on a centered NN. with the orange period. Separate the initials into Nhất and Nguyên while the pass drops in. Respect reduced motion, skip direct links into the portfolio and allow scrolling to finish the sequence immediately.
 
-Use the selected Bơ Orbit mascot on the reverse of the pass and its matching orbital logo in navigation. Prefer restrained, purposeful motion and personal details.
+Use the selected ichibo mascot (lowercase with a tangerine period in the wordmark) on the reverse of the pass and its matching orbital logo in navigation. Prefer restrained, purposeful motion and personal details.
 
-Use palette D (Avocado × Tangerine). Keep the green CTA and pulse, tangerine punctuation, monochrome logo and subtle foil seal. Keep the portrait free of stickers and reveal the animated green Orbit with its orange pit on the reverse.
+Use palette D (Avocado × Tangerine). Keep the green CTA and pulse, tangerine punctuation, monochrome logo and subtle foil seal. Keep the portrait free of stickers and reveal the animated green ichibo with its orange pit on the reverse.
 
 Keep the homepage sequence Hero, Selected Work, About, Recognition, Contact. Put methods, tools and demos inside individual projects. Omit separate Playground and Methods & Tools sections.
 
